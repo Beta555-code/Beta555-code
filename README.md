@@ -120,21 +120,6 @@ Data & BI (Excel)   ███████████░░░░░░░░░
       <b>Stack:</b> Chroma Tester · Weibull Analysis · Excel
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Beta555-code/data-aqi">📡 24/7 Automated Air Quality Telemetry Pipeline</a></h4>
-      <em>Cloud Data Collection · 2026</em>
-      <p>Set up an automated system that collects and saves live air quality data around the clock using scheduled workflows and cloud storage.</p>
-      <b>Stack:</b> GitHub Actions · Microsoft Azure
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌿 IoT-Enabled Smart Bio Air Purifier</h4>
-      <em>Grant Proposal ($5,000 USD) · 2026</em>
-      <p>Designed an air purifier combining HEPA filters with microalgae treatment and basic air sensors to track air quality remotely.</p>
-      <b>Stack:</b> ThingSpeak · Fusion 360 · IoT Sensors
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>📊 Business Requirements & Process Mapping</h4>
       <em>Business Analyst Case Studies · 2026</em>
