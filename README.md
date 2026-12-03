@@ -163,9 +163,6 @@ Data & BI (Excel)   ███████████░░░░░░░░░
   <img height="165" src="https://streak-stats.demolab.com?user=Beta555-code&theme=tokyonight&ring=00C4CC&fire=00C4CC&currStreakLabel=00C4CC&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Beta555-code&theme=tokyo-night&color=00C4CC&point=FFFFFF&hide_border=true" alt="Activity Graph" />
-</p>
 
 ---
 
