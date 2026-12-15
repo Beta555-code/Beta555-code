@@ -147,6 +147,7 @@ Data & BI (Excel)   ███████████░░░░░░░░░
 2025   💼  Pre-Sales & 3D CAD Engineering Intern — FountLab Solutions Pvt. Ltd.
 2023   🏆  National Level Quiz Competition — Merit Recognition
 2023   🇳🇵  All Nepal Rank 427 — Institute of Engineering (IOE) Entrance Examination
+2023   🇳🇵  All Nepal Rank 37 — Kathmandu University Entrance Examination
 2023   🎓  COMPEX Scholarship — Indian Embassy merit-based higher education scholarship
 ```
 
